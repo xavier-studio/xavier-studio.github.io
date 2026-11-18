@@ -67,13 +67,17 @@ em{font-style:italic}
 .sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:clamp(36px,5vw,64px);border-top:1px solid var(--line);padding-top:22px}
 .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,52px);line-height:1.05}
 .feat__grid{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(20px,3vw,48px);row-gap:clamp(64px,8vw,120px)}
-.feat__grid .card:nth-child(even){transform:translateY(clamp(80px,12vw,200px))}
-.feat__grid.filtered .card:nth-child(even){transform:none}
+.feat__grid .card-w:nth-child(even){transform:translateY(clamp(80px,12vw,200px))}
+.feat__grid.filtered .card-w:nth-child(even){transform:none}
 .card{display:block;text-align:left;width:100%}
 .card__media{position:relative;aspect-ratio:16/11;overflow:hidden;background:var(--night-2)}
 .card__media img,.card__media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
 .card:hover .card__media img,.card:hover .card__media video{transform:scale(1.035)}
-.card__play{position:absolute;right:16px;bottom:14px;z-index:2;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:rgba(10,15,23,.72);padding:7px 12px}
+.card:hover .card__play,.card:focus-visible .card__play{background:var(--ivory);color:var(--night)}
+.card__case{display:inline-block;margin-top:14px;color:var(--gold);font-size:13px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:3px;transition:opacity .6s}
+.card.pre + .card__case{opacity:0}
+.sec-head .feat__p{color:var(--mute);font-size:15px;max-width:40ch}
+.card__play{position:absolute;right:16px;bottom:14px;z-index:2;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:rgba(10,15,23,.72);padding:7px 12px;transition:background .3s,color .3s}
 .card__cap{display:grid;grid-template-columns:1fr auto;gap:6px 24px;border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
 .card__t{font-family:var(--serif);font-size:clamp(24px,2.2vw,34px);line-height:1.1}
 .card__type{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:right;align-self:center}
@@ -87,6 +91,8 @@ em{font-style:italic}
 .wall__head p{color:var(--mute);font-size:15px;max-width:40ch;justify-self:end}
 .masonry{columns:3 340px;column-gap:clamp(14px,1.6vw,24px)}
 .tile{break-inside:avoid;margin-bottom:clamp(28px,3vw,44px);display:block;width:100%;text-align:left;position:relative}
+.tile-w{break-inside:avoid;margin-bottom:clamp(28px,3vw,44px)}.tile-w .tile{margin-bottom:0}
+.tile__case{display:inline-block;margin-top:8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid currentColor;padding-bottom:2px}
 .tile__m{position:relative;display:block;background:var(--night-2);overflow:hidden}
 .tile img,.tile video{width:100%;height:auto;transition:opacity .5s var(--ease)}
 .tile:hover .tile__m img,.tile:hover .tile__m video{opacity:.82}
@@ -184,7 +190,7 @@ em{font-style:italic}
   .intro{padding-top:calc(64px + 56px)}
   .intro__h,.intro__p{grid-column:1/13}
   .feat__grid{grid-template-columns:1fr}
-  .feat__grid .card:nth-child(even){transform:none}
+  .feat__grid .card-w:nth-child(even){transform:none}
   .wall__head{grid-template-columns:1fr}
   .wall__head p{justify-self:start}
   .band__l,.band__h,.band__r{grid-column:1/13}
@@ -214,7 +220,7 @@ em{font-style:italic}
 .mnav a[aria-current]{color:var(--ivory)}
 @media (max-width:900px){body{padding-bottom:60px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card__media img,.card__media video{transition:none}}
-@media (max-width:900px){.masonry{columns:2;column-gap:12px}.tile{margin-bottom:22px}.tile__cap{padding-top:8px}.tile__cap b{font-size:16px}.tile__cap i{font-size:12px}}
+@media (max-width:900px){.masonry{columns:2;column-gap:12px}.tile,.tile-w{margin-bottom:22px}.tile-w .tile{margin-bottom:0}.tile__cap{padding-top:8px}.tile__cap b{font-size:16px}.tile__cap i{font-size:12px}}
 .team + .make{padding-top:clamp(56px,6vw,96px)}
 
 /* one-page: studio block sits between featured work and the archive */
@@ -315,3 +321,5 @@ p{text-wrap:pretty}
 /* team: text rows for all three until the matching portraits are ready */
 .team .partners--all{grid-column:1/-1;border-bottom:1px solid var(--line)}
 @media (min-width:901px){.team .partners--all li{grid-template-columns:calc((100% - 11 * 24px) / 12 * 4 + 3 * 24px) minmax(0,1fr);column-gap:24px}}
+
+@media (max-width:900px){.feat .sec-head{display:block}.sec-head .feat__p{margin-top:10px}}

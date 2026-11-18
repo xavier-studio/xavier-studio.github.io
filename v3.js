@@ -22,7 +22,7 @@
     'feat.h': ['Selected work', '精选作品'], 'wall.h': ['More projects.', '更多项目。'], 'pieces': ['pieces', '件'],
     'wall.p': ['One tile per project. Click or tap any of them to see the full set.', '每格一个项目，点击即可查看全套作品。'],
     'empty': ['Nothing in this filter yet.', '这个分类暂时没有作品。'],
-    'play': ['Film', '影片'], 'watch': ['Watch with sound', '打开声音观看'], 'case': ['Read the case', '查看案例'], 'client': ['Client', '客户'], 'close': ['Close', '关闭'],
+    'play': ['Film', '影片'], 'watch': ['Watch with sound', '打开声音观看'], 'case': ['Read the case', '查看案例'], 'view': ['View', '查看'], 'feat.p': ['Tap any project to see the full set.', '点击任一作品，查看全套。'], 'client': ['Client', '客户'], 'close': ['Close', '关闭'],
     'motto': ['People set the direction.<br>AI sets the <em>pace.</em>', '人定方向，<br>AI <em>提速。</em>'],
     'lm.note': ['Logo motion, built in code by the studio', '标志动态，由工作室用代码制作'],
     'band.h': ['Have a project <em>in mind?</em>', '有项目<em>想聊聊？</em>'],
@@ -136,15 +136,17 @@
     const feats = WORKS.filter(w => w.feat && match(w)), arch = filter === 'featured' ? [] : archive().filter(match);
     F.innerHTML = feats.map(w => {
       const ci = coverIdx(w), it = w.items[ci], vid = it.k !== 'i';
-      return `<button class="card" type="button" data-p="${w.id}" data-i="${ci}">
-        <div class="card__media">${mediaHTML(it, label(w), '(max-width:900px) 100vw, 50vw')}${vid ? `<span class="card__play">▶ ${t('play')}</span>` : ''}</div>
-        <div class="card__cap"><span class="card__t">${name(w)}</span><span class="card__type">${w.client ? `<span class="card__c">${t('client')}</span> · ` : ''}${type(w)}</span><span class="card__l">${line(w)}</span></div></button>`;
+      const n = w.items.length, chip = vid ? `▶ ${t('play')}` : `${t('view')}${n > 1 ? ` · ${n}` : ''}`;
+      return `<div class="card-w"><button class="card" type="button" data-p="${w.id}" data-i="${ci}">
+        <div class="card__media">${mediaHTML(it, label(w), '(max-width:900px) 100vw, 50vw')}<span class="card__play">${chip}</span></div>
+        <div class="card__cap"><span class="card__t">${name(w)}</span><span class="card__type">${w.client ? `<span class="card__c">${t('client')}</span> · ` : ''}${type(w)}</span><span class="card__l">${line(w)}</span></div></button>${w.url ? `<a class="card__case" href="${w.url}">${t('case')} →</a>` : ''}</div>`;
     }).join('');
     W.innerHTML = arch.map(w => {
       const ci = coverIdx(w), it = w.items[ci], n = w.items.length;
-      return `<button class="tile" type="button" data-p="${w.id}" data-i="${ci}">
-        <span class="tile__m">${mediaHTML(it, label(w), '(max-width:900px) 50vw, 33vw')}${it.k !== 'i' ? `<span class="tile__vid">▶ ${t('play')}</span>` : ''}</span>
+      const tb = `<button class="tile" type="button" data-p="${w.id}" data-i="${ci}">
+        <span class="tile__m">${mediaHTML(it, label(w), '(max-width:900px) 50vw, 33vw')}<span class="tile__vid">${it.k !== 'i' ? `▶ ${t('play')}` : t('view')}</span></span>
         <span class="tile__cap"><b>${name(w)}</b><i>${type(w)}${n > 1 ? ` · ${n} ${t('pieces')}` : ''}</i></span></button>`;
+      return w.url ? `<div class="tile-w">${tb}<a class="tile__case" href="${w.url}">${t('case')} →</a></div>` : tb;
     }).join('');
     F.classList.toggle('filtered', filter !== 'all' && filter !== 'featured');
     const wl = $('.wall'); if (wl) wl.classList.toggle('is-closed', filter === 'featured');
