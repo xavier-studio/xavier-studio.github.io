@@ -161,8 +161,8 @@ Object.assign(window.T, {
 "zh": "小型护肤品牌"
 },
 "ml.made": {
-"en": "Name, logo, four products, labels, gift box, film",
-"zh": "命名、标志、四款产品、标签、礼盒、影片"
+"en": "Name, logo, four products, labels, gift box, film, ad, sales page",
+"zh": "命名、标志、四款产品、标签、礼盒、影片、广告、销售页"
 },
 "ml.statement": {
 "en": "Most skincare sells the morning: glow, protection, a fresh start. Miralune sells the ten minutes before sleep, when the phone is face down and nobody is watching.",
@@ -243,6 +243,38 @@ Object.assign(window.T, {
 "ml.img.10": {
 "en": "Shelf to unboxing",
 "zh": "从货架到开箱"
+},
+"ml.sell_i": {
+"en": "Selling it",
+"zh": "卖出去"
+},
+"ml.sell_h": {
+"en": "One body, four hooks.",
+"zh": "一个正文，四个开头。"
+},
+"ml.sell": {
+"en": "To sell the serum, we cut a 33-second ad for Reels and TikTok: one shared body and four different openings (a pain call-out, a POV, a pattern break and a question), so the brand can test which one stops the scroll. This is the pattern-break version. The claims stay cosmetic: hydrate, soothe, support the skin barrier.",
+"zh": "为了卖出精华，我们剪了一支 33 秒的 Reels / TikTok 广告：正文共用一套，开头做了四个版本（痛点、POV、打破常规、提问），让品牌测试哪一个最能让人停下来。这是「打破常规」版本。功效说法只停在化妆品范围：保湿、舒缓、支持肌肤屏障。"
+},
+"ml.ad.cap": {
+"en": "Spec ad, pattern-break hook. Concept brand, AI visuals.",
+"zh": "效果广告样片，「打破常规」开头。概念品牌，AI 画面。"
+},
+"ml.page_i": {
+"en": "The sales page",
+"zh": "销售页"
+},
+"ml.page_h": {
+"en": "A page that walks the buyer to checkout.",
+"zh": "一页带着买家走到下单。"
+},
+"ml.page": {
+"en": "The same story as a one-page sales page for Taiwan: problem, fix, ingredients, how to use it, proof points, the offer and FAQ, with the order button always one thumb away.",
+"zh": "同一个故事，做成面向台湾的一页销售页：痛点、解法、成分、用法、信任点、优惠和常见问题，下单按钮始终在拇指够得到的地方。"
+},
+"ml.page.cap": {
+"en": "One-page sales page, in Traditional Chinese",
+"zh": "一页式销售页，繁体中文"
 },
 "ml.img.11": {
 "en": "Campaign",

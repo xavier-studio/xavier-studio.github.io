@@ -58,3 +58,8 @@ body.cs p{text-wrap:pretty}
 .zv.is-zoom .zv__scroll img{max-width:none;max-height:none;cursor:zoom-out}
 .zv__x{position:absolute;top:max(8px,env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));min-height:44px;min-width:44px;padding:0 14px;border:1px solid rgba(239,232,220,.35);background:rgba(6,9,14,.7);color:#EFE8DC;font:500 14px/1 "Work Sans",system-ui,sans-serif;cursor:pointer;z-index:2}
 .zv__hint{position:absolute;left:0;right:0;bottom:max(16px,env(safe-area-inset-bottom,0px));text-align:center;font:400 12px/1.4 "Work Sans",system-ui,sans-serif;color:rgba(239,232,220,.6);pointer-events:none;margin:0}
+
+/* tall media (vertical ad, sales page) inside a case chapter */
+.cs-fig--tall{display:flex;flex-direction:column;align-items:center}
+.cs-fig--tall video,.cs-fig--tall img{display:block;width:auto;max-width:100%;height:auto;max-height:82vh;background:var(--night-2)}
+.cs-fig--tall figcaption{align-self:stretch}
