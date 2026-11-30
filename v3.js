@@ -18,7 +18,7 @@
     'nav.work': ['Work', '作品'], 'nav.studio': ['Studio', '工作室'], 'nav.wa': ['WhatsApp', 'WhatsApp'],
     'intro.h': ['We direct the AI.<br>You get the <em>brand.</em>', '我们驾驭 AI，<br>你得到<em>品牌。</em>'],
     'intro.p': ['Brand, product, film and print, made by a three-person studio. AI where it is faster, craft where it counts.', '品牌、产品、影片与印刷，由三人工作室完成。能用 AI 更快的地方用 AI，需要手艺的地方靠手艺。'],
-    'f.feat': ['Featured', '精选'], 'f.all': ['All', '全部'], 'more.btn': ['See {n} more projects', '再看 {n} 个项目'], 'f.brand': ['Brand', '品牌'], 'f.product': ['Product & campaign', '产品与广告'], 'f.film': ['Film & music', '影片与音乐'], 'f.print': ['Posters & print', '海报与印刷'],
+    'f.feat': ['Featured', '精选'], 'f.all': ['All', '全部'], 'more.btn': ['See {n} more projects', '再看 {n} 个项目'], 'f.brand': ['Brand', '品牌'], 'f.product': ['Product & campaign', '产品与广告'], 'f.film': ['Film & music', '影片与音乐'], 'f.print': ['Posters & print', '海报与印刷'], 'f.real': ['Real footage', '真实拍摄'],
     'feat.h': ['Selected work', '精选作品'], 'wall.h': ['More projects.', '更多项目。'], 'pieces': ['pieces', '件'],
     'wall.p': ['One tile per project. Click or tap any of them to see the full set.', '每格一个项目，点击即可查看全套作品。'],
     'empty': ['Nothing in this filter yet.', '这个分类暂时没有作品。'],
@@ -118,7 +118,7 @@
   const WORKS = (window.WORKS || []).filter(w => !w.hide);
   /* default view = the 8 featured cases only (short page); "All" opens the archive */
   let filter = 'featured', firstRender = true;
-  const FILTERS = ['featured', 'all', 'brand', 'product', 'film', 'print'];
+  const FILTERS = ['featured', 'all', 'brand', 'product', 'film', 'real', 'print'];
   const CHRIS = (window.WORKS_CHRIS || []).filter(c => c.ok).map(c => ({ id: 'chris-' + c.s, name: c.name, zh: c.zh, type: c.type, tzh: c.tzh, cat: c.cat, items: [{ k: 'i', s: 'v3/chris/' + c.s }] }));
   const hasFilm = w => w.items.some(it => it.k !== 'i');
   /* film is read from the items, so a still never counts as film */
