@@ -38,6 +38,10 @@ window.WORKS = [
     lzh:'以温度为核心的浴场品牌，从蒸汽墙一直延伸到储物柜号码牌。',
     items:[{k:'i',s:'v3/ondo-01'},{k:'f',s:'ondo'},{k:'i',s:'v3/ondo-02'},{k:'i',s:'v3/ondo-03'}] },
 
+  { id:'phoumra-wedding', name:'Phoumra & Khinsomaly', zh:'Phoumra & Khinsomaly', type:'Wedding film · Real footage', tzh:'婚礼影片 · 真实拍摄', cat:['film'],
+    line:'A 94-second wedding film for a biker couple, cut to the beat of a classic song from their real photoshoot photos and phone clips. Day, dusk and night each get their own grade. No AI-generated images.',
+    lzh:'为一对机车情侣剪的 94 秒婚礼影片：用他们真实的婚纱照和手机片段，跟着一首经典老歌的节拍剪辑。白天、黄昏和夜晚各有各的调色。没有 AI 生成的画面。',
+    items:[{k:'v',s:'v3/phoumra-wedding-01',f:1},{k:'v',s:'v3/phoumra-wedding-02',f:1}] },
   { id:'kestvar', name:'KESTVAR', zh:'KESTVAR', type:'Product film · 3D', tzh:'产品影片 · 3D', cat:['product','film'],
     line:'A launch film for a 400 mm telephoto lens, modelled, lit and animated in Blender. Eleven versions, until the paint, rubber and glass read as real. A concept for an invented brand.',
     lzh:'为一支 400mm 长焦镜头做的发布影片，在 Blender 中建模、布光与动画。改了十一版，直到烤漆、橡胶和玻璃看起来都像真的。虚构品牌的概念作品。',
