@@ -34,7 +34,7 @@
     'th.c1': ['A Threads user looking for a housing-launch video, about our <a href="#laman-senja">Laman Senja teaser</a>', '<span class="th-tr">译：我正在找这样的东西！</span>一位在找楼盘宣传片的 Threads 用户，看了我们的 <a href="#laman-senja">Laman Senja 预告</a>'],
     'th.q2': ['“Coffee, toast and the receipt on one table: it feels like breakfast just arrived. The concept has everyday warmth straight away.”', '“咖啡、吐司和小票放在同一張桌面上，很有一份早餐剛端上來的感覺。這個品牌概念一下就有了日常的溫度。”'],
     'th.c2': ['<span class="th-tr">Translated from Chinese</span>A reader, about our <a href="#tiga-sudu">Tiga Sudu film</a>', '一位读者，看了我们的 <a href="#tiga-sudu">Tiga Sudu 短片</a>'],
-    'band.btn': ['Message us on WhatsApp', '在 WhatsApp 联系我们'], 'band.mail': ['or email xavierstudio666@gmail.com', '或发邮件至 xavierstudio666@gmail.com'],
+    'band.btn': ['Message us on WhatsApp', '在 WhatsApp 联系我们'], 'band.line': ['or add us on LINE', '或加我们的 LINE'], 'band.mail': ['or email xavierstudio666@gmail.com', '或发邮件至 xavierstudio666@gmail.com'],
     'foot.c': ['© 2026 Xavier Studio', '© 2026 Xavier Studio'],
     's.cap': ['The studio', '工作室'],
     'sf.k1': ['Team', '团队'], 'sf.v1': ['Three people', '三个人'],
